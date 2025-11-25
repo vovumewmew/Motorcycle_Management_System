@@ -1,0 +1,13 @@
+# Thư mục chứa các file .class đã biên dịch
+/bin/
+
+# Các file cài đặt của Eclipse
+.classpath
+.project
+.settings/
+
+# Các file tạm của một số trình soạn thảo
+tempCodeRunnerFile.java
+
+# Các file log
+*.log
